@@ -1,0 +1,247 @@
+{
+  "id": "mac-n-wings-cheese-pull",
+  "mode": "preview",
+  "brand": {
+    "name": "Mac N' Wings",
+    "legal": "Mac N' Wings",
+    "city": "Ontario",
+    "address": "448 Kennedy Rd, Scarborough, ON M1K 2A8",
+    "phone": "416-792-5551",
+    "email": "info@macnwings.ca",
+    "site": "https://macnwings.ca/",
+    "handle": "@themacnwings",
+    "logo": "assets/logo.png",
+    "icon": "assets/icon.png",
+    "favicon": "assets/favicon.ico",
+    "colours": {
+      "bg": "#171515",
+      "panel": "#262222",
+      "accent": "#F79520",
+      "ink": "#FFFFFF",
+      "muted": "#CFC6BE",
+      "good": "#7CF08F",
+      "bad": "#FF7A6B"
+    },
+    "fonts": {
+      "display": {
+        "family": "Barlow Condensed",
+        "files": {
+          "600": "assets/fonts/barlow-condensed-600-latin.woff2",
+          "700": "assets/fonts/barlow-condensed-700-latin.woff2"
+        }
+      },
+      "body": {
+        "family": "Open Sans",
+        "files": {
+          "400 700": "assets/fonts/open-sans-latin.woff2"
+        }
+      }
+    }
+  },
+  "game": {
+    "title": "Cheese Pull",
+    "tagline": "60 seconds. Stretch it as far as it goes. Let go before it snaps.",
+    "how": [
+      "Drag up from the bowl. Let go to eat it.",
+      "Every centimetre is a point. Snap it and you get none.",
+      "Three big stretches in a row: Hot streak x2."
+    ],
+    "tuned": "cp1-18zhtll",
+    "levels": [
+      "Medium",
+      "Hot",
+      "Extra Hot",
+      "Knockout"
+    ],
+    "macs": [
+      {
+        "name": "Classic Mac",
+        "wall": "#B51F6B",
+        "bits": [
+          {
+            "shape": "crumb",
+            "colour": "#D98A2B"
+          }
+        ]
+      },
+      {
+        "name": "Poutine Mac",
+        "wall": "#1F6FB2",
+        "bits": [
+          {
+            "shape": "curd",
+            "colour": "#FFF3D6"
+          },
+          {
+            "shape": "chunk",
+            "colour": "#D9962F"
+          }
+        ],
+        "drizzle": "#5A2E14"
+      },
+      {
+        "name": "Tandoori Chicken Mac",
+        "wall": "#0B7A55",
+        "bits": [
+          {
+            "shape": "chunk",
+            "colour": "#D2491F"
+          },
+          {
+            "shape": "ring",
+            "colour": "#B8447A"
+          }
+        ],
+        "drizzle": "#F29A54"
+      },
+      {
+        "name": "Pepperoni Pizza Mac",
+        "wall": "#4A3A8C",
+        "bits": [
+          {
+            "shape": "slice",
+            "colour": "#B5301F"
+          },
+          {
+            "shape": "leaf",
+            "colour": "#3E9B45"
+          }
+        ],
+        "drizzle": "#C8321E"
+      },
+      {
+        "name": "Buffalo Chicken Mac",
+        "wall": "#B51F6B",
+        "bits": [
+          {
+            "shape": "chunk",
+            "colour": "#E0661C"
+          },
+          {
+            "shape": "leaf",
+            "colour": "#4FB04A"
+          }
+        ],
+        "drizzle": "#E2501C"
+      },
+      {
+        "name": "Eelam Spicy Chicken Mac",
+        "wall": "#1F6FB2",
+        "bits": [
+          {
+            "shape": "chunk",
+            "colour": "#C98A3A"
+          },
+          {
+            "shape": "ring",
+            "colour": "#9C4A9A"
+          },
+          {
+            "shape": "leaf",
+            "colour": "#D8281E"
+          }
+        ],
+        "drizzle": "#FFF6E6"
+      },
+      {
+        "name": "Jerk Chicken Mac",
+        "wall": "#0B7A55",
+        "bits": [
+          {
+            "shape": "chunk",
+            "colour": "#7A3A1C"
+          },
+          {
+            "shape": "ring",
+            "colour": "#E8C23A"
+          }
+        ],
+        "drizzle": "#4A1F10"
+      },
+      {
+        "name": "Truffle Mushroom Mac",
+        "wall": "#4A3A8C",
+        "bits": [
+          {
+            "shape": "slice",
+            "colour": "#A9835C"
+          },
+          {
+            "shape": "crumb",
+            "colour": "#8A5A2B"
+          }
+        ],
+        "drizzle": "#FFF3DC"
+      }
+    ]
+  },
+  "prizes": {
+    "slowNight": "Tuesday",
+    "terms": "Example prizes. One per person per week.",
+    "everyone": {
+      "id": "garlic-bread",
+      "name": "Garlic bread with any mac",
+      "short": "Free garlic bread",
+      "value": 8
+    },
+    "tiers": [
+      {
+        "id": "mac",
+        "min": 3740,
+        "name": "A Classic Mac on us",
+        "short": "Free Classic Mac",
+        "value": 14.45,
+        "perWeek": 5
+      },
+      {
+        "id": "fries",
+        "min": 3205,
+        "name": "Eelam Fries on us",
+        "short": "Free Eelam Fries",
+        "value": 12.45,
+        "perWeek": 10
+      },
+      {
+        "id": "bites",
+        "min": 2670,
+        "name": "A box of Mac Bites on us",
+        "short": "Free Mac Bites",
+        "value": 10.95,
+        "perWeek": 20
+      }
+    ],
+    "weekly": {
+      "name": "a Family combo",
+      "short": "Family combo",
+      "value": 95.95,
+      "count": 1
+    }
+  },
+  "cta": {
+    "label": "Order online",
+    "url": "https://macnwings.ca/location/?utm_source=game&utm_medium=game&utm_campaign=cheese-pull"
+  },
+  "rules": {
+    "regions": "Ontario",
+    "adultAge": 18,
+    "start": "[start date]",
+    "end": "[end date]",
+    "onePer": "week",
+    "expiryDays": 30,
+    "privacyUrl": "[privacy page link]"
+  },
+  "consent": {
+    "email": "Email me Mac N' Wings news and offers. Unsubscribe any time.",
+    "text": "Text me Mac N' Wings offers. Reply STOP to end."
+  },
+  "share": {
+    "line": "Can you out-pull me?",
+    "url": "cheesepull.damora.ca"
+  },
+  "board": {
+    "size": 10
+  },
+  "analytics": {
+    "gtm": ""
+  }
+}
